@@ -4,6 +4,7 @@ html{scroll-behavior:smooth}
 body.new a{color:#09090b}
 body.new a:hover{opacity:.82}
 .sp{display:none}
+.pc h1{font-size:min(38px,calc((100vw - 140px) / 27))!important}
 [id]{scroll-margin-top:8px}
 summary{cursor:pointer}
 @media(max-width:820px){.pc{display:none}.sp{display:block}}
